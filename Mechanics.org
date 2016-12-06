@@ -9,5 +9,3 @@ Jump        [E]
 Restart     [R]
 
 Quit        [ESC]
-
-
