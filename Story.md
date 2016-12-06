@@ -1,0 +1,1 @@
+"The general premise is that the player exists in a fantasy world, finds a weapon that allows him to shoot projectiles of various types and what not and uncovers an ancient science fiction civilization that was lost to time thousands of years prior."
