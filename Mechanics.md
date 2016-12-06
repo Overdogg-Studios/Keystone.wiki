@@ -1,4 +1,5 @@
 **Controls**
+
 Move Left 	[Arrow Key Left]
 
 Move Right  [Arrow Key Right]
