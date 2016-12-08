@@ -1,0 +1,1 @@
+First and foremost, what we have going so far is the main character of the game, Allen. Allen started out as a placeholder name and is still very subject to change. The workings we have of Allen as a character right now, is that he's an Indiana Jones-esc adventurer searching the vast planets in the galaxy for legendary artifacts.
