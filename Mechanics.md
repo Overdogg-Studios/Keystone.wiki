@@ -25,3 +25,4 @@ Current combinations [ideas only, need confirmation]:
 * Hold right/left against wall = Wall cling (gradually sliding down the wall as the button is held, crouch for faster sliding)
 * Wall cling -> Jump = Wall jump
 
+Important note:  Long jumping keeps the player in the "roll" animation.  This causes them to somersault through the air and means that they can't aim or cling to walls while in this state.
