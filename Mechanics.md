@@ -21,7 +21,7 @@ Current combinations [ideas only, need confirmation]:
 * Crouch -> Walk left or right = Crawl.  Useful for going under low ceilings or hazards.
 * Roll -> Jump = Long jump, depending on the speed the player was going when beginning the roll.  The player is in the somersault animation until around halfway through the jump.
 * Crouch -> Jump = Super jump [think along the lines of the Mario somersault jump]
-* Jump -> Crouch = Fall faster
+* Crouch while falling = Fall faster [activates a few frames later]
 * Hold right/left against wall = Wall cling (gradually sliding down the wall as the button is held, crouch for faster sliding)
 * Wall cling -> Jump = Wall jump
 
