@@ -6,6 +6,7 @@ ___
 | Walk Right     | Arrow Key Right      |
 | Run Left     | Double-tap Arrow Key Left |
 | Run Right     | Double-tap Key Right      |
+| Aim up   | Arrow Key Up     |
 | Crouch    | Arrow Key Down      |
 | Stand  | Arrow Key Up [while crouching]     |
 | Jump | E     |
