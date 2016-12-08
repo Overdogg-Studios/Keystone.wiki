@@ -26,3 +26,5 @@ Current combinations [ideas only, need confirmation]:
 * Wall cling -> Jump = Wall jump
 
 Important note:  Long jumping keeps the player in the "roll" animation.  This causes them to somersault through the air and means that they can't aim or cling to walls while in this state.
+
+Important note 2: Wall jumps aren't infinitely chaining.  After the second(or third) wall jump, the player goes into the somersault animation and can't wall jump anymore.
