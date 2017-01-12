@@ -1,10 +1,13 @@
 **Controls**
 ___
-| Operation     | Button          |
+| Ability     | Button          |
 | ------------- |:-------------:|
 | Move Left     | Arrow Key Left |
 | Move Right     | Arrow Key Right      |
 | Sprint     | Shift |
+|Roll               |Space + Arrow Key Left/Arrow Key Right|
+|Jump               |E|
+|Wall Jump          |E + Arrow Key Left/Arrow Key Right|
 | Aim Up     | Arrow Key Up      |
 | Aim Down   | Arrow Key Down     |
 | Aim Up Right    | Arrow Key Up + Arrow Key Right      |
@@ -15,9 +18,6 @@ ___
 |Exit Crouch        |Arrow Key Up|
 |Primary Fire       |A|
 |Secondary Fire     |S|
-|Roll               |Space + Arrow Key Left/Arrow Key Right|
-|Jump               |E|
-|Wall Jump          |E + Arrow Key Left/Arrow Key Right|
 |Restart            |R|
 |Pause/Menu         |ESC|
 |Select Menu Option |Enter or Space|
