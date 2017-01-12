@@ -8,7 +8,7 @@ On one particularly fateful expedition, Allen is exploring an ancient underwater
 
 Unable to resist such a call to an adventure, Allen sets off on a journey of galactic proportions to obtain the 9 other parts of The Keystone, and discover what lays at the heart of this mystery.
 
-Frequently Asked Questions 
+## Frequently Asked Questions 
 
 What is Keystone?
 
