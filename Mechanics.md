@@ -2,16 +2,27 @@
 ___
 | Operation     | Button          |
 | ------------- |:-------------:|
-| Walk Left     | Arrow Key Left |
-| Walk Right     | Arrow Key Right      |
-| Run Left     | Double-tap Arrow Key Left |
-| Run Right     | Double-tap Key Right      |
-| Aim up   | Arrow Key Up     |
-| Crouch    | Arrow Key Down      |
-| Stand  | Arrow Key Up [while crouching]     |
-| Jump | E     |
-| Restart | R |
-| Pause/Quit | ESC |
+| Move Left     | Arrow Key Left |
+| Move Right     | Arrow Key Right      |
+| Sprint     | Shift |
+| Aim Up     | Arrow Key Up      |
+| Aim Down   | Arrow Key Down     |
+| Aim Up Right    | Arrow Key Up + Arrow Key Right      |
+| Aim Down Right  | Arrow Key Down + Arrow Key Right]     |
+|Aim Top Left     | Arrow Key Up + Arrow Key Left |
+|Aim Bottom Left   |Arrow Key Down + Arrow Key Left|
+|Crouch             |Arrow Key Down|
+|Exit Crouch        |Arrow Key Up|
+|Primary Fire       |A|
+|Secondary Fire     |S|
+|Roll               |Space + Arrow Key Left/Arrow Key Right|
+|Jump               |E|
+|Wall Jump          |E + Arrow Key Left/Arrow Key Right|
+|Restart            |R|
+|Pause/Menu         |ESC|
+|Select Menu Option |Enter or Space|
+|Navigate Menu      |Arrow Keys|
+|Enter Door         |Arrow Key Up|
 
 Combinations of these movement options lead to additional abilities.
 
