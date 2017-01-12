@@ -1,4 +1,6 @@
-Overdogg Productions presents Keystone
+Overdogg Productions presents 
+
+# Keystone
 
 Keystone follows the story of xenoarchaeologist and explorer Allen as he travels across the galaxy in pursuit of ancient artifacts and lost civilizations. Allen is daring, courageous and inquisitive, willing to put his own life on the line time and time again in the name of science and the preservation of history. That said, he's not above pocketing some of the more historically irrelevant (yet valuable) objects he finds along his adventures if it means being able to continue his philanthropic efforts.
 
@@ -7,7 +9,6 @@ On one particularly fateful expedition, Allen is exploring an ancient underwater
 Unable to resist such a call to an adventure, Allen sets off on a journey of galactic proportions to obtain the 9 other parts of The Keystone, and discover what lays at the heart of this mystery.
 
 Frequently Asked Questions 
-════════════════════════════════════════════════════════════════════════════════
 
 What is Keystone?
 
