@@ -2,11 +2,11 @@ Overdogg Productions presents
 
 # Keystone
 
-Keystone follows the story of xenoarchaeologist and explorer Allen as he travels across the galaxy in pursuit of ancient artifacts and lost civilizations. Allen is daring, courageous and inquisitive, willing to put his own life on the line time and time again in the name of science and the preservation of history. That said, he's not above pocketing some of the more historically irrelevant (yet valuable) objects he finds along his adventures if it means being able to continue his philanthropic efforts.
+Keystone follows the story of xenoarchaeologist and explorer Allen as he travels across the galaxy in pursuit of ancient artifacts and lost civilizations. Allen is daring, courageous and inquisitive, willing to put his own life on the line time and time again in the name of science and history. That said, he's not above pocketing some of the more historically irrelevant (yet valuable) objects he finds along his adventures if it means being able to continue his philanthropic efforts.
 
-On one particularly fateful expedition, Allen is exploring an ancient underwater pyramid on the desert planet Taranius when he stumbles upon the first piece of an ancient artifact referenced in nearby wall carvings as "The Keystone". Upon investigating the Keystone, Allen discovers that when fully assembled, The Keystone can unlock an ancient perpetual energy machine with the throughput necessary to power an entire galactic civilization for untold eons.
+On one particularly fateful expedition, Allen is exploring an ancient pyramid on the desert planet Taranius when he stumbles upon the first piece of an ancient artifact referenced in nearby wall carvings as "The Keystone". Upon investigating the Keystone, Allen discovers that when fully assembled, The Keystone can unlock an ancient perpetual energy machine with the throughput necessary to power an entire galactic civilization.
 
-Unable to resist such a call to an adventure, Allen sets off on a journey of galactic proportions to obtain the 9 other parts of The Keystone, and discover what lays at the heart of this mystery.
+Unable to resist such a call to an adventure, Allen sets off on a journey of galactic proportions to obtain the 9 other parts of The Keystone.
 
 ## Frequently Asked Questions 
 
