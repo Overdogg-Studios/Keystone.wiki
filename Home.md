@@ -1,1 +1,0 @@
-Welcome to the Allen wiki! Everything here is still under development and is subject to change as we're still in the early stages. Stay tuned for more!
