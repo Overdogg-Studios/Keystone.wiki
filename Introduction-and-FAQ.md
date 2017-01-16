@@ -1,4 +1,4 @@
-Overdogg Productions presents 
+Overdogg Studios presents 
 
 # Keystone
 
@@ -12,11 +12,11 @@ Unable to resist such a call to an adventure, Allen sets off on a journey of gal
 
 **What is Keystone?**
 
-Keystone is an extremely difficult 2D Platformer for PC/OSX/Linux by Overdogg Productions, a small development team situated near Washington DC. Keystone is being released to the public for free, and it's source code is available under the Non-Comercial Creative Commons License.
+Keystone is an extremely difficult 2D Platformer for PC/OSX/Linux by Overdogg Studios, a small development team situated near Washington DC. Keystone is being released to the public for free, and it's source code is available under the Non-Comercial Creative Commons License.
 
 **What is our goal?**
 
-Keystone is first and foremost an educational project designed to enable us at Overdogg Productions to develop the skills necessary to design and publish a complete game. The game may one day be available for purchase, but the entire game will always and forever remain free to the public. 
+Keystone is first and foremost an educational project designed to enable us at Overdogg Studios to develop the skills necessary to design and publish a complete game. The game may one day be available for purchase, but the entire game will always and forever remain free to the public. 
 
 **When will Keystone be released?**
 
@@ -28,7 +28,7 @@ Being an extremely difficult game, the amount of time it takes to beat Keystone 
 
 **Why make it such a difficult game?**
 
-While there are a plethora of 2D platformers on the market today, we at Overdogg Productions believe that there is a niche for extraordinarily tough precision platformers created by games like "I Wanna Be The Guy" or "Super Meat Boy" that is severely lacking in new content.  
+While there are a plethora of 2D platformers on the market today, we at Overdogg Studios believe that there is a niche for extraordinarily tough precision platformers created by games like "I Wanna Be The Guy" or "Super Meat Boy" that is severely lacking in new content.  
 
 **What is the purpose of writing this Game Design Document?**
 
