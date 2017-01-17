@@ -1,4 +1,4 @@
-![Alt text](http://i.imgur.com/RnlHaoe.png)
+
 
 # Keystone
 
@@ -9,6 +9,8 @@ On one particularly fateful expedition, Allen is exploring an ancient pyramid on
 Unable to resist such a call to an adventure, Allen sets off on a journey of galactic proportions to obtain the 9 other parts of The Keystone.
 
 ## Frequently Asked Questions 
+
+![Alt text](http://i.imgur.com/RnlHaoe.png)
 
 **What is Keystone?**
 
