@@ -1,5 +1,4 @@
-Overdogg Studios presents 
-
+[Imgur](http://i.imgur.com/RnlHaoe.png)
 # Keystone
 
 Keystone follows the story of xenoarchaeologist and explorer Allen as he travels across the galaxy in pursuit of ancient artifacts and lost civilizations. Allen is daring, courageous and inquisitive, willing to put his own life on the line time and time again in the name of science and history. That said, he's not above pocketing some of the more historically irrelevant (yet valuable) objects he finds along his adventures if it means being able to continue his philanthropic efforts.
