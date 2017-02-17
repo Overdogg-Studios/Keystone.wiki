@@ -1,6 +1,6 @@
 All programmers should abide by the following guidelines to assure that code remains easily manageable and understood.
 
-#### 1. All method names should be traditional Camel-Case, and all variables should be in Java Camel-Case.
+#### 1. All method names should be UpperCamelCase, and all variables should be in lowerCamelCase.
 ```
 int myExampleVariable = 0
 public int MyFunction(int myVariable)
@@ -56,7 +56,7 @@ int theVariableThatControlsHowFastThePlayerMoves; //Extremely bad. Is way too lo
 ```
 public const int CONSTANT_NUMBER = 10;
 ```
-#### 8. File names should be written in camel case and "import" or "using" statements should be located at the very top of the file before any class declarations.
+#### 8. File names should be written in UpperCamelCase and "import" or "using" statements should be located at the very top of the file before any class declarations.
 
 ```
 using MyLibrary;
@@ -65,15 +65,17 @@ using My.Collections;
 public class MyExampleScript : ClassBeingExtended {
     //Class stuff goes here.
 }
+```
+
 #### 9. All places where brackets might be technically "optional" are non-optional. Always include brackets proceeding conditionals.
 
 ```
-//Bad. Do not write this.
+// Bad. Do not write this.
 if(a == b)
     return a;
 
 //Good. Write it like this.
-if(a == b) {
+if(a == b) { 
     return b;
 }
 ```
