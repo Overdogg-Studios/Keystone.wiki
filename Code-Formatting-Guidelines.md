@@ -6,7 +6,6 @@ All programmers should abide by the following guidelines to assure that code rem
 int MyExampleVariable = 0
 public int MyFunction(int MyVariable)
 ```
-
 2. The first bracket of a new method or conditional should share a line with it's method or conditional's declaration.
 ```
 public int MyFunction(int MyVariable) {
